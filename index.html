@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .blinkhard {
+    animation: blinker 1s linear infinite; 
+}
+@keyframes blinker {
+    50% {
+        opacity: 0; 
+    }
+}
+ button {
+            display: block;
+            margin: 20px auto;
+            padding: 8px 16px;
+            font-size: medium;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h3 style="color:blueviolet; text-align: center; font-size: larger;"class="blinkhard">
+        Setup: <span id="getSetup"></span></h3>
+    <h4 style="color:blueviolet; text-align: center; font-size: large;"class="blinkhard">
+        Punchline: <span id="getPunchline"></span></h4>
+        <button onclick="getRandomJoke()">Get New Joke </button>
+    <script src="./random_joke.js">
+        
+    </script>
+</body>
+</html>
